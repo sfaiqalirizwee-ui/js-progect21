@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./sty;e.css">
+</head>
+<body>
+    
+   <div class="form">
+    <div class="h1">
+        <h1>hello sir</h1>
+    </div>
+
+      <label for="ask gemini"></label>
+      <input type="text" id="ask gemini" placeholder="ask gemini">
+       <button onclick="handlesubmit()">Submit</button>
+       </div>
+ <div>
+        <h1 id="result"></h1>
+    </div>
+    
+        <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script>
+
+       const inputValue = document.querySelector("#ask gemini")
+        const myResult = document.querySelector("#result").innerText
+        let apikey = `AIzaSyDqQYKOVuN5kvSenuqF2GpCESDtGyzVQq4`;
+        console.log(myResult)
+
+     const handlesubmit = () => {
+            console.log("ask gemini = ",inputValue.value)
+
+
+
+            axios.post(` http://example-library.googleapis.com/v1/publishers/mypublisher/books?key=${apikey}`, {
+         model: "gemini-2.5-flash",
+         contents: "Explain how AI works in a few words",
+         })
+         .then(function (response) {
+         document.writeln(response)
+         })
+         .catch(function (error) {
+          document.writeln(error)
+         });
+
+     }
+  handlesubmit()
+    </script>
+</body>
+</html>

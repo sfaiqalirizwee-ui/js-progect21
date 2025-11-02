@@ -1,0 +1,23 @@
+body{
+    background: #2d2d2d;
+}
+
+.form{
+    height: 200px;
+    width: 140px;
+    color: #2d2d2d;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30%;
+    margin-left: 25%;
+   
+    
+
+}
+.form input{
+    width: 500px;
+    height: 100px;
+    background-color: #2d2d2d;
+    justify-content: center;
+    align-items: center;
+}
